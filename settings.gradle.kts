@@ -1,0 +1,1 @@
+rootProject.name = "Java_Practice7"
