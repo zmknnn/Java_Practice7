@@ -34,7 +34,7 @@ public class OrderService {
 
         if (amount >= 5000) {
             return 0;
-        } else if (amount > 1000) {
+        } else if (amount >= 1000) {
             return 100;
         }
 

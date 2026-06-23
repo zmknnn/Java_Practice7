@@ -1,5 +1,4 @@
 
-
 import org.assertj.core.api.SoftAssertions;
 import org.example.*;
 import org.junit.jupiter.api.BeforeEach;
@@ -168,37 +167,28 @@ class OrderServiceTest {
     }
 
     //5
-    @Test
+  /*  @Test
     void checkNormalDeliveryCost() {
 
-        assertThat(OrderService.calculateDeliveryCost(6000))
-                .isEqualTo(0);
+        assertThat(OrderService.calculateDeliveryCost(6000)).isEqualTo(0);
 
-        assertThat(OrderService.calculateDeliveryCost(2000))
-                .isEqualTo(100);
+        assertThat(OrderService.calculateDeliveryCost(2000)).isEqualTo(100);
 
-        assertThat(OrderService.calculateDeliveryCost(500))
-                .isEqualTo(200);
-    }
+        assertThat(OrderService.calculateDeliveryCost(500)).isEqualTo(200);
+    }*/
 
    @Test
     void checkAllDeliveryCostCases() {
 
-        assertThat(OrderService.calculateDeliveryCost(6000))
-                .isEqualTo(0);
+        assertThat(OrderService.calculateDeliveryCost(6000)).isEqualTo(0);
 
-        assertThat(OrderService.calculateDeliveryCost(5000))
-                .isEqualTo(100);
+        assertThat(OrderService.calculateDeliveryCost(5000)).isEqualTo(100);
 
-        assertThat(OrderService.calculateDeliveryCost(2000))
-                .isEqualTo(100);
+        assertThat(OrderService.calculateDeliveryCost(2000)).isEqualTo(100);
 
-        assertThat(OrderService.calculateDeliveryCost(1000))
-                .isEqualTo(200);
+        assertThat(OrderService.calculateDeliveryCost(1000)).isEqualTo(200);
 
-        assertThat(OrderService.calculateDeliveryCost(500))
-                .isEqualTo(200);
+        assertThat(OrderService.calculateDeliveryCost(500)).isEqualTo(200);
     }
-
 
 }
