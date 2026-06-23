@@ -168,7 +168,7 @@ class OrderServiceTest {
     }
 
     //5
-   /* @Test
+    @Test
     void checkNormalDeliveryCost() {
 
         assertThat(OrderService.calculateDeliveryCost(6000))
@@ -179,7 +179,7 @@ class OrderServiceTest {
 
         assertThat(OrderService.calculateDeliveryCost(500))
                 .isEqualTo(200);
-    }*/
+    }
 
    @Test
     void checkAllDeliveryCostCases() {
