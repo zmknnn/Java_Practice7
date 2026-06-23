@@ -30,14 +30,12 @@ public class OrderService {
         return true;
     }
 
-    public static double calculateDeliveryCost(double amount) {
-
+    public static int calculateDeliveryCost(int amount) {
         if (amount >= 5000) {
             return 0;
         } else if (amount >= 1000) {
             return 100;
         }
-
         return 200;
     }
 }
